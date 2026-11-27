@@ -1,0 +1,6 @@
+parking_gui
+parking_console
+*.exe
+*.o
+.DS_Store
+__pycache__/
